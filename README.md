@@ -237,7 +237,7 @@ The destination folder must be private, with no other processes changing it duri
 
 ## Protecting existing machines
 
-Protected machines and ports are defined in the [local protection configuration](docs/PROTECAO_LOCAL.md) (in Portuguese). Before using commands that make changes, create the private configuration file. Without a valid configuration, operations that depend on this protection are blocked.
+Protected machines and ports are defined in the [local protection configuration](docs/PROTECAO_LOCAL.en.md). Before using commands that make changes, create the private configuration file. Without a valid configuration, operations that depend on this protection are blocked.
 
 VMForge has safeguards against accidental changes to pre-existing virtual machines. Operations that make changes look up the UUID, even if the VM has been renamed. The wizard avoids ports reserved for protected machines. Never select that VM's files or folders as the destination.
 
@@ -273,23 +273,23 @@ Install the wheel in that environment and run `python -I -m vmforge --version` w
 - If Guest Additions/SSH times out, the VM is kept for diagnosis. Automatic resumption is not guaranteed.
 - Updates can take a while and may need another boot to activate a new kernel. Kali's graphical applications need a separate accessibility evaluation.
 
-See [the roadmap](docs/ROADMAP.md) and [the delivery log](docs/ENTREGAS.md) (in Portuguese). Not affiliated with Oracle or Kali Linux.
+See [the roadmap](docs/ROADMAP.en.md) and [the delivery log](docs/ENTREGAS.en.md). Not affiliated with Oracle or Kali Linux.
 
 ## VMForge Community
 
-VMForge Community is an open-source project under the Apache License, Version 2.0. Improvements, fixes, tests and documentation can be proposed by the community. See [CONTRIBUTING.md](CONTRIBUTING.md).
+VMForge Community is an open-source project under the Apache License, Version 2.0. Improvements, fixes, tests and documentation can be proposed by the community. See [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 
 ## VMForge Enterprise — planned
 
-A future commercial edition may include additional private features, customization and enterprise support. These features are not included in the public repository. See [Community and Enterprise](docs/COMMUNITY_ENTERPRISE.md).
+A future commercial edition may include additional private features, customization and enterprise support. These features are not included in the public repository. See [Community and Enterprise](docs/COMMUNITY_ENTERPRISE.en.md).
 
 ## Security
 
-To report vulnerabilities, see [SECURITY.md](SECURITY.md).
+To report vulnerabilities, see [SECURITY.en.md](SECURITY.en.md).
 
 ## License
 
-Copyright © 2026 Júlia Schaden Exterkoetter. Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [COPYRIGHT.md](COPYRIGHT.md).
+Copyright © 2026 Júlia Schaden Exterkoetter. Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [COPYRIGHT.en.md](COPYRIGHT.en.md).
 
 ---
 
@@ -384,7 +384,7 @@ La carpeta de destino debe ser privada, sin otros procesos modificándola durant
 
 ## Protección de las máquinas existentes
 
-Las máquinas y los puertos protegidos se definen en la [configuración local de protección](docs/PROTECAO_LOCAL.md) (en portugués). Antes de usar comandos que hacen cambios, crea el archivo de configuración privado. Sin una configuración válida, se bloquean las operaciones que dependen de esta protección.
+Las máquinas y los puertos protegidos se definen en la [configuración local de protección](docs/PROTECAO_LOCAL.es.md). Antes de usar comandos que hacen cambios, crea el archivo de configuración privado. Sin una configuración válida, se bloquean las operaciones que dependen de esta protección.
 
 VMForge tiene protecciones para evitar cambios accidentales en máquinas virtuales preexistentes. Las operaciones que hacen cambios consultan el UUID, incluso si la VM fue renombrada. El asistente evita los puertos reservados para las máquinas protegidas. Nunca elijas los archivos o directorios de esa VM como destino.
 
@@ -420,20 +420,20 @@ Instala el wheel en ese entorno y ejecuta `python -I -m vmforge --version` con e
 - Si hay un timeout de Guest Additions/SSH, la VM se conserva para el diagnóstico. No hay garantía de reanudación automática.
 - Las actualizaciones pueden tardar y requerir un reinicio posterior para activar un kernel nuevo. Las aplicaciones gráficas de Kali necesitan una evaluación de accesibilidad aparte.
 
-Consulta [el roadmap](docs/ROADMAP.md) y [el registro de entregas](docs/ENTREGAS.md) (en portugués). No hay afiliación con Oracle ni con Kali Linux.
+Consulta [el roadmap](docs/ROADMAP.es.md) y [el registro de entregas](docs/ENTREGAS.es.md). No hay afiliación con Oracle ni con Kali Linux.
 
 ## VMForge Community
 
-VMForge Community es un proyecto de código abierto bajo la Apache License, Version 2.0. La comunidad puede proponer mejoras, correcciones, pruebas y documentación. Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
+VMForge Community es un proyecto de código abierto bajo la Apache License, Version 2.0. La comunidad puede proponer mejoras, correcciones, pruebas y documentación. Consulta [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
 
 ## VMForge Enterprise — planeado
 
-Una futura línea comercial podrá incluir funciones adicionales privadas, personalizaciones y soporte empresarial. Estas funciones no están incluidas en el repositorio público. Consulta [Community y Enterprise](docs/COMMUNITY_ENTERPRISE.md).
+Una futura línea comercial podrá incluir funciones adicionales privadas, personalizaciones y soporte empresarial. Estas funciones no están incluidas en el repositorio público. Consulta [Community y Enterprise](docs/COMMUNITY_ENTERPRISE.es.md).
 
 ## Seguridad
 
-Para reportar vulnerabilidades, consulta [SECURITY.md](SECURITY.md).
+Para reportar vulnerabilidades, consulta [SECURITY.es.md](SECURITY.es.md).
 
 ## Licencia
 
-Copyright © 2026 Júlia Schaden Exterkoetter. Licenciado bajo la Apache License, Version 2.0. Consulta [LICENSE](LICENSE), [NOTICE](NOTICE) y [COPYRIGHT.md](COPYRIGHT.md).
+Copyright © 2026 Júlia Schaden Exterkoetter. Licenciado bajo la Apache License, Version 2.0. Consulta [LICENSE](LICENSE), [NOTICE](NOTICE) y [COPYRIGHT.es.md](COPYRIGHT.es.md).

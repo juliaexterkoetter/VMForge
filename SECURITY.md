@@ -1,5 +1,7 @@
 # Política de segurança
 
+🌐 **Português** · [English](SECURITY.en.md) · [Español](SECURITY.es.md)
+
 O VMForge está em desenvolvimento e não é certificado para produção.
 
 Para reportar uma vulnerabilidade, prefira a opção de reporte privado de vulnerabilidades do GitHub, caso esteja habilitada no repositório, ou entre em contato privadamente com a mantenedora pelos canais profissionais indicados no perfil público.

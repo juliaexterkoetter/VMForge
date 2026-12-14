@@ -1,5 +1,7 @@
 # Como contribuir para o VMForge Community
 
+🌐 **Português** · [English](CONTRIBUTING.en.md) · [Español](CONTRIBUTING.es.md)
+
 Contribuições de código, testes, documentação, correções de segurança e acessibilidade são bem-vindas.
 
 Antes de desenvolver uma alteração grande, abra uma issue para discutir a proposta. Para uma correção pequena, você pode abrir diretamente um Pull Request.

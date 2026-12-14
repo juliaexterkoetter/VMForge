@@ -1,5 +1,7 @@
 # Proteção local de máquinas virtuais
 
+🌐 **Português** · [English](PROTECAO_LOCAL.en.md) · [Español](PROTECAO_LOCAL.es.md)
+
 O VMForge utiliza uma configuração local para identificar máquinas virtuais protegidas e portas reservadas.
 
 As informações pessoais de cada laboratório não fazem parte do código-fonte público.

@@ -1,5 +1,7 @@
 # Recuperacao e limpeza controlada
 
+🌐 **Português** · [English](RECOVERY.en.md) · [Español](RECOVERY.es.md)
+
 `vmforge recover` aceita uma imagem previamente extraida e exige UUIDs esperados
 para a VM e para o disco. A recuperacao nao extrai novamente e nao altera a
 imagem 7z original. Confirma as identidades, os caminhos, os conflitos de nome,

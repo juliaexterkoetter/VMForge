@@ -1,5 +1,7 @@
 # Direitos autorais — VMForge
 
+🌐 **Português** · [English](COPYRIGHT.en.md) · [Español](COPYRIGHT.es.md)
+
 Copyright © 2026 Júlia Schaden Exterkoetter.
 
 O código do VMForge Community disponibilizado neste repositório é licenciado sob a Apache License, Version 2.0. Veja [LICENSE](LICENSE) e [NOTICE](NOTICE).

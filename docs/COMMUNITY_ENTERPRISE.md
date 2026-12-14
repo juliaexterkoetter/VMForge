@@ -1,5 +1,7 @@
 # VMForge Community e Enterprise
 
+🌐 **Português** · [English](COMMUNITY_ENTERPRISE.en.md) · [Español](COMMUNITY_ENTERPRISE.es.md)
+
 O VMForge pretende adotar uma estratégia *Open Core*: uma base pública para colaboração e uma linha comercial de funcionalidades ou serviços adicionais.
 
 ## Community

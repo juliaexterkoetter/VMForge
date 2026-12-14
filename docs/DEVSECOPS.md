@@ -1,5 +1,7 @@
 # Verificacoes de seguranca automatizadas
 
+🌐 **Português** · [English](DEVSECOPS.en.md) · [Español](DEVSECOPS.es.md)
+
 O VMForge usa os testes automatizados existentes no GitHub Actions e adiciona duas camadas complementares:
 
 - Dependabot: verifica semanalmente atualizacoes do ecossistema Python e das actions do GitHub. Novas versoes podem gerar Pull Requests, que precisam de revisao antes do merge.

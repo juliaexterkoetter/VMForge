@@ -1,5 +1,7 @@
 # Registro de entregas — 13/11/2026
 
+🌐 **Português** · [English](ENTREGAS.en.md) · [Español](ENTREGAS.es.md)
+
 O desenvolvimento preservou o código existente, as alterações locais e a imagem original. Não foram executadas operações mutáveis em VMs reais nem provisionamento SSH real.
 
 | Entrega | Branch e commits | Arquivos principais | Validação local | PR |

@@ -1,5 +1,7 @@
 # Continuação de provisionamento
 
+🌐 **Português** · [English](RESUME_PROVISION.en.md) · [Español](RESUME_PROVISION.es.md)
+
 O comando `python -B -m vmforge resume-provision` retoma exclusivamente a etapa SSH
 em uma VM de teste já registrada, sem extrair ou registrar uma segunda VM.
 
